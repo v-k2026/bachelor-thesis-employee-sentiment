@@ -1,5 +1,7 @@
 # Does Worker Wellbeing Pay Off? Analysis pipeline
 
+**[Read the thesis (PDF)](thesis.pdf)**
+
 Code behind the bachelor's thesis *"Does Worker Wellbeing Pay Off? Employee Sentiment,
 Operating Performance, and Risk-Adjusted Stock Returns in the S&P 500, 2013–2023"*
 (Volodymyr Kotselko, WU Vienna, 2026).
@@ -34,8 +36,6 @@ anything.
 [05 fundamentals](https://v-k2026.github.io/bachelor-thesis-employee-sentiment/notebooks_html/05_fundamentals_panel.html) ·
 [06 factors](https://v-k2026.github.io/bachelor-thesis-employee-sentiment/notebooks_html/06_factors.html) ·
 [07 merged panels](https://v-k2026.github.io/bachelor-thesis-employee-sentiment/notebooks_html/07_merged_panels.html)
-
-The thesis itself is [`thesis.pdf`](thesis.pdf).
 
 ## What is here
 
